@@ -35,7 +35,7 @@ OpenAI 公佈 GPT-Ada 時，展示了一個案例：一位 Codex 工程師，兩
 
 ## 手動安裝
 
-把 `one-person-fleet/` 整個資料夾放進 Codex 的技能目錄 `~/.codex/skills/`（或用 Codex 內建的 `$skill-installer`，路徑填 `one-person-fleet`），然後新開一個對話。
+把 `one-person-fleet/` 整個資料夾放進 Codex 的技能目錄 `~/.agents/skills/`（或用 Codex 內建的 `$skill-installer`，路徑填 `one-person-fleet`），然後新開一個對話。
 
 ## 你可以這樣說
 
