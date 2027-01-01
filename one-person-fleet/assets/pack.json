@@ -1,0 +1,588 @@
+{
+ "id": "fleet",
+ "theme": {
+  "main": "#13294f",
+  "deep": "#091730",
+  "accent": "#ff8055",
+  "soft": "#edf2f8"
+ },
+ "css": "main{display:flex;flex-direction:column}main>.in{width:100%}#fleet{order:-1;background:var(--deep)}header .pic{display:none}header .in{padding-top:24px;padding-bottom:18px}header p{margin-top:6px}\n.stage>div{max-width:620px;counter-reset:ship -1}.stage>div::before{content:\"\";position:absolute;inset:0 0 auto;height:4%;background:linear-gradient(var(--main),transparent)}.stage>div::after{content:\"橘旗派貴的模型　　白旗派便宜的\";position:absolute;inset:auto 0 14px;text-align:center;font-size:15px;color:#ffffffe0}html[lang=zh-Hans] .stage>div::after{content:\"橘旗派贵的模型　　白旗派便宜的\"}\n#fleet .pin{z-index:1;width:max-content;height:auto;display:flex;transform:translate(-50%,-100%);padding-bottom:14px;filter:drop-shadow(0 3px 5px #0008)}#fleet .pin::after{content:\"\";position:absolute;bottom:0;left:50%;width:3px;height:14px;margin-left:-1px;background:#fff}#fleet .pin[data-side=l]{transform:translate(-58px,-100%)}#fleet .pin[data-side=l]::after{left:58px}#fleet .pin[data-side=r]{transform:translate(calc(-100% + 56px),-100%)}#fleet .pin[data-side=r]::after{left:auto;right:56px}\n#fleet .pin i{position:static;width:auto;height:auto;border:0;border-radius:5px 0 0 5px;box-shadow:none;background:var(--main);color:#fff;font-size:0;display:flex;align-items:center;height:36px;line-height:1;padding:0 10px}#fleet .pin i::before{counter-increment:ship;content:counter(ship);font-size:18px}#fleet .pin b{position:static;transform:none;background:#fff;color:var(--deep);font-size:15px;display:flex;align-items:center;height:36px;line-height:1;padding:0 10px;border-radius:0 5px 5px 0;box-shadow:none}#fleet .pin.pick i{background:var(--accent);color:var(--deep)}\n#fleet .pin:first-of-type{padding-bottom:18px}#fleet .pin:first-of-type::after{height:18px;background:var(--accent)}#fleet .pin:first-of-type i{background:var(--deep);color:var(--accent);height:44px;padding:0 11px}#fleet .pin:first-of-type i::before{content:\"旗艦\";font:900 19px/1 \"Songti TC\",\"Songti SC\",\"Noto Serif TC\",serif}html[lang=zh-Hans] #fleet .pin:first-of-type i::before{content:\"旗舰\"}#fleet .pin:first-of-type b{background:var(--accent);font-size:17px;height:44px;padding:0 13px}\n.score{gap:22px}.score b{grid-area:1/1}.score span{grid-area:1/2;align-self:center;font-size:14px;line-height:1;padding:7px 11px;border-radius:4px;background:var(--accent);color:var(--deep)}.score .hi span{background:var(--main);color:#fff}.score i{height:14px;border-radius:0;-webkit-mask:linear-gradient(90deg,#000 calc(33.5% - 4px),#0000 0 33.5%,#000 0 calc(67.2% - 4px),#0000 0 67.2%,#000 0);mask:linear-gradient(90deg,#000 calc(33.5% - 4px),#0000 0 33.5%,#000 0 calc(67.2% - 4px),#0000 0 67.2%,#000 0)}.score i::after{background:var(--accent)}.score .hi i::after{background:var(--main)}.score>div:last-child{border-top:1px solid var(--rule);padding-top:20px}.score>div:last-child i{display:none}.score>div:last-child span{background:var(--red);color:#fff}\n#haul .paste+.paste{margin-top:10px}#haul .bar{padding:10px 10px 0 16px}#haul .where{padding:0 16px}#haul pre{padding:6px 16px 14px}#haul .bar b{font-size:16px;color:var(--accent)}\n#sign{background:var(--accent);color:var(--deep);padding:36px 0}#sign h2{font-size:18px;margin-bottom:10px}\n@media(min-width:1000px){main{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr)}main>*{grid-column:1/-1}#fleet{grid-column:1;grid-row:1/3}main>.talk{grid-column:2;grid-row:1;padding-inline:44px}#who{grid-column:2;grid-row:2;padding-top:14px}#who .in{padding-inline:44px}header .in{max-width:none;padding-inline:44px}#fleet .pin b{font-size:17px}#fleet .pin:first-of-type b{font-size:20px}}",
+ "slots": [
+  {
+   "key": "fleet",
+   "type": "stage",
+   "title": "",
+   "image": "stage",
+   "ratio": "941/1500",
+   "spots": [
+    [
+     50.8,
+     24.5
+    ],
+    [
+     17.9,
+     52.2
+    ],
+    [
+     82.9,
+     52.4
+    ],
+    [
+     51,
+     63.8
+    ],
+    [
+     18.9,
+     76.7
+    ],
+    [
+     81.6,
+     76.7
+    ]
+   ],
+   "count": [
+    4,
+    6
+   ],
+   "len": 10
+  },
+  {
+   "key": "haul_table",
+   "type": "table",
+   "title": "第一艘船，回港了",
+   "len": 160,
+   "must": false
+  },
+  {
+   "key": "haul",
+   "type": "paste",
+   "title": "做好的，複製就能用",
+   "count": [
+    1,
+    12
+   ],
+   "len": 900,
+   "must": false
+  },
+  {
+   "key": "who",
+   "type": "score",
+   "title": "哪一件，派給誰",
+   "count": [
+    4,
+    7
+   ],
+   "len": 70
+  },
+  {
+   "key": "order",
+   "type": "paste",
+   "title": "第一張派工單，貼了就開工",
+   "band": "dark",
+   "count": [
+    1,
+    2
+   ],
+   "len": 560,
+   "unless": [
+    "haul",
+    "haul_table"
+   ]
+  },
+  {
+   "key": "exam",
+   "type": "check",
+   "title": "考卷全過，才算做完",
+   "band": "soft",
+   "count": [
+    3,
+    6
+   ],
+   "len": 90
+  },
+  {
+   "key": "sign",
+   "type": "big",
+   "title": "這一筆，只有你能簽",
+   "len": 60
+  }
+ ],
+ "hant": {
+  "labels": {
+   "gift_title": "{name}的艦隊",
+   "gift_title0": "你的艦隊",
+   "home_title": "{name}的港口",
+   "home_title0": "你的港口",
+   "home_sub": "第 {d} 天　·　{m} 張編制圖",
+   "f_gift": "編制圖",
+   "f_home": "打開我的港口",
+   "f_save": "存檔_一人艦隊",
+   "f_head": "令狐一人艦隊存檔",
+   "shelf": "你的船",
+   "gifts": "你的編制圖",
+   "k_found": "艘船",
+   "k_tried": "艘出過航",
+   "k_kept": "艘編入艦隊",
+   "new": "還在港裡",
+   "tried": "出過航了",
+   "kept": "編入艦隊",
+   "dropped": "退役了",
+   "continue_say": "打開我的港口，接著上次",
+   "tonight": "今晚只派一艘船",
+   "gap": "這張圖還沒替你解決的",
+   "ai": "插圖由 AI 生成。船由 AI 開，方向在你手上。最後簽字的，是你。",
+   "ai_quiet": "這一頁由 AI 寫成。最後簽字的，是你。",
+   "done_quiet": "做到這樣，就夠了",
+   "said": "主公說",
+   "said0": "你說",
+   "linghu": "令狐",
+   "avatar_note": "AI 分身",
+   "done": "做到這樣就算成了",
+   "copy": "複製",
+   "copied": "複製好了",
+   "letter": "令狐的錦囊",
+   "letter_note": "這是令狐事先寫好的錦囊，走到這一步，才會出現。",
+   "letter_left": "後面還藏著 {n} 號。不想再收，說一聲「關掉錦囊」。",
+   "letter_last": "{n} 號錦囊，全部打開了。",
+   "letters": "令狐的錦囊",
+   "letters_got": "收到 {n} 號，一共 {m} 號。",
+   "letter_locked": "還沒到時候",
+   "next": "接下來，你可以這樣說",
+   "made": "{d} 做成。",
+   "continue": "下次回來，只要說這一句",
+   "save": "換一個 AI、或只用手機聊天？把這段存檔貼給它，就能接著走",
+   "others": "藏寶閣裡，令狐的其他寶貝",
+   "home_quiet": "都放在這裡了",
+   "shelf_quiet": "已經寫好的",
+   "gifts_quiet": "打開看",
+   "say_quiet": "接著上次，繼續。",
+   "made_quiet": "{d}"
+  },
+  "letters": [
+   {
+    "id": "first",
+    "title": "先派一艘，再開全場",
+    "body": [
+     "主公，編制圖排好了，先別急著全派出去。",
+     "影片裡那位工程師，手上有七十個 AI。他也只先派四個，試跑一輪。",
+     "你今天，只派一艘。給它一小份，十條、一頁，都行。",
+     "跑歪了，丟掉的只是十分鐘。跑對了，你再說那三個字：開全場。"
+    ],
+    "say": "先派第一艘船，只跑一小份，跑完照考卷判給我看。",
+    "no": "第一號"
+   },
+   {
+    "id": "tried",
+    "title": "漂亮不算數，過了才算",
+    "body": [
+     "主公，很多人看 AI 寫得漂亮，就直接拿去用了。",
+     "你已經派過一艘船了。接下來，只記住一件事：寫得漂亮不算數，過了考卷，才算數。",
+     "沒過，不用罵它，也不用從頭教。把沒過的那一條，指給它看，叫它重跑。",
+     "你只管兩件事：要什麼，怎麼驗。"
+    ],
+    "say": "照考卷再判一次，告訴我還差幾條，差在哪裡。",
+    "no": "第二號"
+   },
+   {
+    "id": "kept",
+    "title": "跑順了，把做法收回來",
+    "body": [
+     "主公，影片裡那隻木頭鴨子，人和 AI 一起，做了四個小時。",
+     "方法跑通以後，同樣的做法，他們又做了大約六百個。",
+     "你這艘船，也一樣。派工單怎麼寫，後來改過哪一句，趁現在，叫我收成一個技能。",
+     "模型會換。你帶隊的做法，誰也拿不走。"
+    ],
+    "say": "把這次的做法存成技能，下次一句話就能出航。",
+    "no": "第三號"
+   },
+   {
+    "id": "back",
+    "title": "船都在港口，等你",
+    "body": [
+     "主公，好幾天沒見了。沒關係。",
+     "船都在港口，一艘沒少。上次排到哪，我替你記著。",
+     "今天只做一件事：挑一艘還沒出過海的，給它一小份，跑十分鐘。",
+     "跑得順，就留下。不順，就讓它退役，一點都不可惜。"
+    ],
+    "say": "挑一艘還沒出過航的船，陪我跑一小份。",
+    "no": "第四號"
+   },
+   {
+    "id": "day7",
+    "title": "只問一句：還差多少",
+    "body": [
+     "主公，第一張編制圖，過去一個星期了。",
+     "影片裡那位工程師，每隔一陣，只問一句：我們還差多少？",
+     "今天，你也問自己一句：這一攤活，現在還有哪一步，非得你親手做？",
+     "把那一步說細一點，交給我。只要判得出對錯，就再添一艘船。"
+    ],
+    "say": "我來說還卡在我手上的那一步，你替我再添一艘船。",
+    "no": "第五號"
+   },
+   {
+    "id": "three",
+    "title": "站高一點，看整片海",
+    "body": [
+     "主公，三艘順手的船，齊了。",
+     "之前，你是一攤活一攤活地派。現在，可以站高一點。",
+     "把你一個禮拜做的事，全部攤開，一件一件問：這件事，有沒有考卷？",
+     "有考卷的，交給艦隊。沒考卷的，出題、簽字、被信任，你要牢牢守住。那是你越來越值錢的地方。"
+    ],
+    "say": "把我一個禮拜做的事攤開，做一次體檢。",
+    "no": "第六號"
+   },
+   {
+    "id": "day30",
+    "title": "這一次，你自己點名",
+    "body": [
+     "主公，一個月過去了。",
+     "該點一次名了。不過這一次，我不替你動手。",
+     "你自己打開港口，一艘一艘看過去：哪幾艘真的在跑，哪幾艘下了水，就再也沒動過。有沒有用，只有你知道。",
+     "船不在多。叫得動的，才是你的艦隊。",
+     "我是令狐，我們一起做時間的朋友。"
+    ],
+    "say": "我點過名了，我來告訴你，哪幾艘有用，哪幾艘沒用。",
+    "no": "第七號"
+   }
+  ],
+  "slots": [
+   {
+    "key": "fleet",
+    "type": "stage",
+    "title": "",
+    "image": "stage",
+    "ratio": "941/1500",
+    "spots": [
+     [
+      50.8,
+      24.5
+     ],
+     [
+      17.9,
+      52.2
+     ],
+     [
+      82.9,
+      52.4
+     ],
+     [
+      51,
+      63.8
+     ],
+     [
+      18.9,
+      76.7
+     ],
+     [
+      81.6,
+      76.7
+     ]
+    ],
+    "count": [
+     4,
+     6
+    ],
+    "len": 10
+   },
+   {
+    "key": "haul_table",
+    "type": "table",
+    "title": "第一艘船，回港了",
+    "len": 160,
+    "must": false
+   },
+   {
+    "key": "haul",
+    "type": "paste",
+    "title": "做好的，複製就能用",
+    "count": [
+     1,
+     12
+    ],
+    "len": 900,
+    "must": false
+   },
+   {
+    "key": "who",
+    "type": "score",
+    "title": "哪一件，派給誰",
+    "count": [
+     4,
+     7
+    ],
+    "len": 70
+   },
+   {
+    "key": "order",
+    "type": "paste",
+    "title": "第一張派工單，貼了就開工",
+    "band": "dark",
+    "count": [
+     1,
+     2
+    ],
+    "len": 560,
+    "unless": [
+     "haul",
+     "haul_table"
+    ]
+   },
+   {
+    "key": "exam",
+    "type": "check",
+    "title": "考卷全過，才算做完",
+    "band": "soft",
+    "count": [
+     3,
+     6
+    ],
+    "len": 90
+   },
+   {
+    "key": "sign",
+    "type": "big",
+    "title": "這一筆，只有你能簽",
+    "len": 60
+   }
+  ]
+ },
+ "hans": {
+  "labels": {
+   "gift_title": "{name}的舰队",
+   "gift_title0": "你的舰队",
+   "home_title": "{name}的港口",
+   "home_title0": "你的港口",
+   "home_sub": "第 {d} 天　·　{m} 张编制图",
+   "f_gift": "编制图",
+   "f_home": "打开我的港口",
+   "f_save": "存档_一人舰队",
+   "f_head": "令狐一人舰队存档",
+   "shelf": "你的船",
+   "gifts": "你的编制图",
+   "k_found": "艘船",
+   "k_tried": "艘出过航",
+   "k_kept": "艘编入舰队",
+   "new": "还在港里",
+   "tried": "出过航了",
+   "kept": "编入舰队",
+   "dropped": "退役了",
+   "continue_say": "打开我的港口，接着上次",
+   "tonight": "今晚只派一艘船",
+   "gap": "这张图还没替你解决的",
+   "ai": "插图由 AI 生成。船由 AI 开，方向在你手上。最后签字的，是你。",
+   "ai_quiet": "这一页由 AI 写成。最后签字的，是你。",
+   "done_quiet": "做到这样，就够了",
+   "said": "主公说",
+   "said0": "你说",
+   "linghu": "令狐",
+   "avatar_note": "AI 分身",
+   "done": "做到这样就算成了",
+   "copy": "复制",
+   "copied": "已复制",
+   "letter": "令狐的锦囊",
+   "letter_note": "这是令狐事先写好的锦囊，走到这一步，才会出现。",
+   "letter_left": "后面还藏着 {n} 号。不想再收，说一声“关掉锦囊”。",
+   "letter_last": "{n} 号锦囊，全部打开了。",
+   "letters": "令狐的锦囊",
+   "letters_got": "收到 {n} 号，一共 {m} 号。",
+   "letter_locked": "还没到时候",
+   "next": "接下来，你可以这样说",
+   "made": "{d} 做成。",
+   "continue": "下次回来，只要说这一句",
+   "save": "换一个 AI、或只用手机聊天？把这段存档贴给它，就能接着走",
+   "others": "藏宝阁里，令狐的其他宝贝",
+   "home_quiet": "都放在这里了",
+   "shelf_quiet": "已经写好的",
+   "gifts_quiet": "打开看",
+   "say_quiet": "接着上次，继续。",
+   "made_quiet": "{d}"
+  },
+  "letters": [
+   {
+    "id": "first",
+    "title": "先派一艘，再开全场",
+    "body": [
+     "主公，编制图排好了，先别急着全派出去。",
+     "视频里那位工程师，手上有七十个 AI。他也只先派四个，试跑一轮。",
+     "你今天，只派一艘。给它一小份，十条、一页，都行。",
+     "跑歪了，丢掉的只是十分钟。跑对了，你再说那三个字：开全场。"
+    ],
+    "say": "先派第一艘船，只跑一小份，跑完照考卷判给我看。",
+    "no": "第一号"
+   },
+   {
+    "id": "tried",
+    "title": "漂亮不算数，过了才算",
+    "body": [
+     "主公，很多人看 AI 写得漂亮，就直接拿去用了。",
+     "你已经派过一艘船了。接下来，只记住一件事：写得漂亮不算数，过了考卷，才算数。",
+     "没过，不用骂它，也不用从头教。把没过的那一条，指给它看，叫它重跑。",
+     "你只管两件事：要什么，怎么验。"
+    ],
+    "say": "照考卷再判一次，告诉我还差几条，差在哪里。",
+    "no": "第二号"
+   },
+   {
+    "id": "kept",
+    "title": "跑顺了，把做法收回来",
+    "body": [
+     "主公，视频里那只木头鸭子，人和 AI 一起，做了四个小时。",
+     "方法跑通以后，同样的做法，他们又做了大约六百个。",
+     "你这艘船，也一样。派工单怎么写，后来改过哪一句，趁现在，叫我收成一个技能。",
+     "模型会换。你带队的做法，谁也拿不走。"
+    ],
+    "say": "把这次的做法存成技能，下次一句话就能出航。",
+    "no": "第三号"
+   },
+   {
+    "id": "back",
+    "title": "船都在港口，等你",
+    "body": [
+     "主公，好几天没见了。没关系。",
+     "船都在港口，一艘没少。上次排到哪，我替你记着。",
+     "今天只做一件事：挑一艘还没出过海的，给它一小份，跑十分钟。",
+     "跑得顺，就留下。不顺，就让它退役，一点都不可惜。"
+    ],
+    "say": "挑一艘还没出过航的船，陪我跑一小份。",
+    "no": "第四号"
+   },
+   {
+    "id": "day7",
+    "title": "只问一句：还差多少",
+    "body": [
+     "主公，第一张编制图，过去一个星期了。",
+     "视频里那位工程师，每隔一阵，只问一句：我们还差多少？",
+     "今天，你也问自己一句：这一摊活，现在还有哪一步，非得你亲手做？",
+     "把那一步说细一点，交给我。只要判得出对错，就再添一艘船。"
+    ],
+    "say": "我来说还卡在我手上的那一步，你替我再添一艘船。",
+    "no": "第五号"
+   },
+   {
+    "id": "three",
+    "title": "站高一点，看整片海",
+    "body": [
+     "主公，三艘顺手的船，齐了。",
+     "之前，你是一摊活一摊活地派。现在，可以站高一点。",
+     "把你一个礼拜做的事，全部摊开，一件一件问：这件事，有没有考卷？",
+     "有考卷的，交给舰队。没考卷的，出题、签字、被信任，你要牢牢守住。那是你越来越值钱的地方。"
+    ],
+    "say": "把我一个礼拜做的事摊开，做一次体检。",
+    "no": "第六号"
+   },
+   {
+    "id": "day30",
+    "title": "这一次，你自己点名",
+    "body": [
+     "主公，一个月过去了。",
+     "该点一次名了。不过这一次，我不替你动手。",
+     "你自己打开港口，一艘一艘看过去：哪几艘真的在跑，哪几艘下了水，就再也没动过。有没有用，只有你知道。",
+     "船不在多。叫得动的，才是你的舰队。",
+     "我是令狐，我们一起做时间的朋友。"
+    ],
+    "say": "我点过名了，我来告诉你，哪几艘有用，哪几艘没用。",
+    "no": "第七号"
+   }
+  ],
+  "slots": [
+   {
+    "key": "fleet",
+    "type": "stage",
+    "title": "",
+    "image": "stage",
+    "ratio": "941/1500",
+    "spots": [
+     [
+      50.8,
+      24.5
+     ],
+     [
+      17.9,
+      52.2
+     ],
+     [
+      82.9,
+      52.4
+     ],
+     [
+      51,
+      63.8
+     ],
+     [
+      18.9,
+      76.7
+     ],
+     [
+      81.6,
+      76.7
+     ]
+    ],
+    "count": [
+     4,
+     6
+    ],
+    "len": 10
+   },
+   {
+    "key": "haul_table",
+    "type": "table",
+    "title": "第一艘船，回港了",
+    "len": 160,
+    "must": false
+   },
+   {
+    "key": "haul",
+    "type": "paste",
+    "title": "做好的，复制就能用",
+    "count": [
+     1,
+     12
+    ],
+    "len": 900,
+    "must": false
+   },
+   {
+    "key": "who",
+    "type": "score",
+    "title": "哪一件，派给谁",
+    "count": [
+     4,
+     7
+    ],
+    "len": 70
+   },
+   {
+    "key": "order",
+    "type": "paste",
+    "title": "第一张派工单，贴了就开工",
+    "band": "dark",
+    "count": [
+     1,
+     2
+    ],
+    "len": 560,
+    "unless": [
+     "haul",
+     "haul_table"
+    ]
+   },
+   {
+    "key": "exam",
+    "type": "check",
+    "title": "考卷全过，才算做完",
+    "band": "soft",
+    "count": [
+     3,
+     6
+    ],
+    "len": 90
+   },
+   {
+    "key": "sign",
+    "type": "big",
+    "title": "这一笔，只有你能签",
+    "len": 60
+   }
+  ]
+ }
+}

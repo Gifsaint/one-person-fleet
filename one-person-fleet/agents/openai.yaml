@@ -1,4 +1,4 @@
 interface:
   display_name: "一人艦隊"
-  short_description: "行業體檢＋五步帶隊：出題、立規矩、定考卷、派艦隊、問進度收方法"
-  default_prompt: "用 $one-person-fleet 給我做一次行業體檢。"
+  short_description: "說出最耗時間的一攤活，拿到一張艦隊編制圖；五步帶隊：出題、立規矩、定考卷、派艦隊、問進度收方法"
+  default_prompt: "用 $one-person-fleet 啟動。"
